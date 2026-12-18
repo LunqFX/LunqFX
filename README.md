@@ -8,7 +8,7 @@
   <a href="https://lunqfx.com?utm_source=github&utm_medium=profile&utm_campaign=org-readme"><img src="https://img.shields.io/badge/Website-lunqfx.com-0D0F12?style=for-the-badge" alt="lunqfx.com" /></a>
   <a href="https://www.tradingview.com/u/LunqFX/"><img src="https://img.shields.io/badge/TradingView-3.3K%2B%20Followers%20%C2%B7%2050%2B%20Scripts-0F8A5F?style=for-the-badge" alt="TradingView" /></a>
   <a href="https://lunqfx.github.io/ftmo-prop-firm-risk-calculator-mt4-mt5/"><img src="https://img.shields.io/badge/Live%20Web%20Tool-Prop%20Risk%20Simulator-0F8A5F?style=for-the-badge" alt="Prop Risk Simulator" /></a>
-  <a href="https://t.me/LunqFX_Sales"><img src="https://img.shields.io/badge/Support-Telegram-0D0F12?style=for-the-badge" alt="Telegram Support" /></a>
+  <a href="https://lunqfx.github.io/mt4-mt5-backtest-report-analyzer/"><img src="https://img.shields.io/badge/Live%20Web%20Tool-MT4%2FMT5%20Report%20Analyzer-0D0F12?style=for-the-badge" alt="Report Analyzer" /></a>
 </p>
 
 ---
@@ -17,18 +17,20 @@
 
 We are an independent trading software studio building **strictly closed-candle, non-repainting indicators** and **fixed-Stop-Loss Expert Advisors** for **MetaTrader 4**, **MetaTrader 5**, and **TradingView**.
 
-Most trading tools look clean on historical screenshots and break down in live markets. Every open-source utility on this GitHub profile exists so you can audit signals, size risk accurately for prop-firm rules, and verify our engineering standard before spending a dollar.
+Most trading tools look clean on historical screenshots and break down in live markets. Every open-source utility on this GitHub profile exists so you can audit signals, analyze broker spreads and trade reports, size risk accurately for prop-firm rules, and inspect our engineering standard before spending a dollar.
 
 ---
 
-### Start Here (Pick What You Need in 10 Seconds)
+### Start Here (Open-Source MIT Utilities)
 
 | What You Want to Do | Open-Source Repository | Platform |
 |---|---|---|
 | **Check if any MT4/MT5/Pine indicator repaints** | [**mt4-mt5-non-repainting-tester**](https://github.com/LunqFX/mt4-mt5-non-repainting-tester) — Strategy Tester auditor + Node.js code scanner | MT4 · MT5 · Pine v6 · CLI |
-| **Plot XAUUSD `$50`/`$10` round levels, PDH/PDL & Asian box** | [**mt4-mt5-xauusd-gold-levels**](https://github.com/LunqFX/mt4-mt5-xauusd-gold-levels) — clean levels + live `$0.10 = 1 pip` HUD | MT4 · MT5 |
 | **Calculate FTMO lot sizes & simulate 10% drawdown breach odds** | [**ftmo-prop-firm-risk-calculator-mt4-mt5**](https://github.com/LunqFX/ftmo-prop-firm-risk-calculator-mt4-mt5) — on-chart monitor + [live browser simulator](https://lunqfx.github.io/ftmo-prop-firm-risk-calculator-mt4-mt5/) | MT4 · MT5 · Browser |
+| **Audit MT4/MT5 trade reports & detect hidden martingale EAs** | [**mt4-mt5-backtest-report-analyzer**](https://github.com/LunqFX/mt4-mt5-backtest-report-analyzer) — 1-click CSV exporters + [live browser analyzer](https://lunqfx.github.io/mt4-mt5-backtest-report-analyzer/) | MT4 · MT5 · Browser · CLI |
+| **Log live broker spreads & expose rollover spike hours** | [**mt4-mt5-broker-spread-slippage-logger**](https://github.com/LunqFX/mt4-mt5-broker-spread-slippage-logger) — read-only CSV spread logger + 24h GMT summary CLI | MT4 · MT5 · CLI |
 | **Browse 26+ free TradingView scripts & Pine v6 templates** | [**tradingview-pinescript-non-repainting-suite**](https://github.com/LunqFX/tradingview-pinescript-non-repainting-suite) — ICT/SMC, Order Flow CVD, Volume Profile & Risk | TradingView · Pine v6 |
+| **Explore curated MT4/MT5, MQL4/5 & Pine Script resources** | [**awesome-metatrader-mql4-mql5-pinescript**](https://github.com/LunqFX/awesome-metatrader-mql4-mql5-pinescript) — vendor-neutral open-source directory | MT4 · MT5 · Pine · Python |
 
 ---
 
