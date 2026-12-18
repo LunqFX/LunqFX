@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://lunqfx.com?utm_source=github&utm_medium=profile&utm_campaign=org-readme"><img src="https://img.shields.io/badge/Website-lunqfx.com-0D0F12?style=for-the-badge" alt="lunqfx.com" /></a>
   <a href="https://www.tradingview.com/u/LunqFX/"><img src="https://img.shields.io/badge/TradingView-3.3K%2B%20Followers%20%C2%B7%2050%2B%20Scripts-0F8A5F?style=for-the-badge" alt="TradingView" /></a>
+  <a href="https://lunqfx.github.io/xauusd-gold-trading-toolkit-mt4-mt5/"><img src="https://img.shields.io/badge/Live%20Web%20Tool-XAUUSD%20Gold%20Calculator-D97706?style=for-the-badge" alt="XAUUSD Gold Calculator" /></a>
   <a href="https://lunqfx.github.io/ftmo-prop-firm-risk-calculator-mt4-mt5/"><img src="https://img.shields.io/badge/Live%20Web%20Tool-Prop%20Risk%20Simulator-0F8A5F?style=for-the-badge" alt="Prop Risk Simulator" /></a>
   <a href="https://lunqfx.github.io/mt4-mt5-backtest-report-analyzer/"><img src="https://img.shields.io/badge/Live%20Web%20Tool-MT4%2FMT5%20Report%20Analyzer-0D0F12?style=for-the-badge" alt="Report Analyzer" /></a>
 </p>
@@ -25,6 +26,7 @@ Most trading tools look clean on historical screenshots and break down in live m
 
 | What You Want to Do | Open-Source Repository | Platform |
 |---|---|---|
+| **Calculate XAUUSD Gold lot size, pip value & GMT session volatility** | [**xauusd-gold-trading-toolkit-mt4-mt5**](https://github.com/LunqFX/xauusd-gold-trading-toolkit-mt4-mt5) — ATR Risk HUD + [live XAUUSD browser calculator](https://lunqfx.github.io/xauusd-gold-trading-toolkit-mt4-mt5/) | MT4 · MT5 · Browser · CLI |
 | **Check if any MT4/MT5/Pine indicator repaints** | [**mt4-mt5-non-repainting-tester**](https://github.com/LunqFX/mt4-mt5-non-repainting-tester) — Strategy Tester auditor + Node.js code scanner | MT4 · MT5 · Pine v6 · CLI |
 | **Calculate FTMO lot sizes & simulate 10% drawdown breach odds** | [**ftmo-prop-firm-risk-calculator-mt4-mt5**](https://github.com/LunqFX/ftmo-prop-firm-risk-calculator-mt4-mt5) — on-chart monitor + [live browser simulator](https://lunqfx.github.io/ftmo-prop-firm-risk-calculator-mt4-mt5/) | MT4 · MT5 · Browser |
 | **Audit MT4/MT5 trade reports & detect hidden martingale EAs** | [**mt4-mt5-backtest-report-analyzer**](https://github.com/LunqFX/mt4-mt5-backtest-report-analyzer) — 1-click CSV exporters + [live browser analyzer](https://lunqfx.github.io/mt4-mt5-backtest-report-analyzer/) | MT4 · MT5 · Browser · CLI |
